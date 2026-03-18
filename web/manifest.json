@@ -1,0 +1,11 @@
+{
+  "name": "Memento Mori: Diario Estoico",
+  "short_name": "Memento Mori",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0C0A09",
+  "theme_color": "#B45309",
+  "description": "Un diario de reflexión estoica diaria.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
